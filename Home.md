@@ -1,4 +1,4 @@
-**Ontwerp en maak voor een opdrachtgever een interactieve toepassing die voor iedereen toegankelijk is.**
+# Ontwerp en maak voor een opdrachtgever een interactieve toepassing die voor iedereen toegankelijk is.
 
 ## Doel van deze opdracht
 
