@@ -6,7 +6,7 @@
 * [🛠️ Bouwen](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen#iteratie-1)
 * [📊 Testen](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen#iteratie-1)
 ## ➰ Iteratie 2 (25-29 mar)
-* [✍ Ontwerpen](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen#iteratie-2)
+* [🤔 Analyseren](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyseren#iteratie-2)
 * [🛠️ Bouwen](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen#iteratie-2)
 * [📊 Testen](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen#iteratie-2)
 ## ➰ Iteratie 3 (01-05 apr)
